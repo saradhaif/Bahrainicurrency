@@ -1,5 +1,7 @@
 # Bahraini Currency Detection
 
+## Deployed App [https://bahrainicurrencyapp.streamlit.app/]
+
 ## Project Overview
 
 A computer vision project designed to detect Bahraini dinar banknotes in images and identify their denominations. The project uses object detection to locate individual banknotes with bounding boxes and classify them according to their monetary value.
