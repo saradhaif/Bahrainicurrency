@@ -1,1 +1,0 @@
-# Bahraini currency classification
